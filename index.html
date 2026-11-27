@@ -3,51 +3,24 @@
     <head>
         <title>cuhlet</title>
         <link rel="icon" href="/favicon.ico">
-        <style type="text/css">
-            html { overflow-y: hidden; }
-            @font-face { font-family: Teko; font-weight:medium; src: url('Teko.ttf');}
-            .center {
-                display: block;
-                margin-left: auto;
-                margin-right: auto;
+        <style>
+            html, body {
                 margin: 0;
-                position: absolute;
-                top: 50%;
-                left: 50%;
-                -ms-transform: translate(-50%, -50%);
-                transform: translate(-50%, -50%);
+                height: 100%;
+                overflow: hidden;
+                background-color: #141414;
             }
-            /* portrait mode */
-            @media screen and (orientation: portrait) {
-            .center {
-                width: auto;
-                height: 50%;
+            img {
+                position: fixed;
+                top: 20%;
+                left: 20%;
+                width: 60%;
+                height: 60%;
+                object-fit: contain;
             }
-            }
-
-            /* landscape mode */
-            @media screen and (orientation: landscape) {
-            .center {
-                width: 50%;
-                height: auto;
-            }
-            }
-            .centered {
-                position: absolute;
-                top: 50%;
-                left: 50%;
-                transform: translate(-50%, -50%);
-                }
-            </style>    
+        </style>
     </head>
-    <body style="background-color:#141414;">
-        <img src="cdn\img\3.jpg" class="center">
-        <!--<div class="centered"><h1 style="text-align:center; font-family:Teko; color:white; font-size:300%;"> lil cuhsy </h1>
-        <iframe style="border: 0; width: 100%; height: 400px;" 
-        src="https://bandcamp.com/EmbeddedPlayer/album=609760384/size=large/bgcol=ffffff/linkcol=658889/" 
-        seamless>
-        </iframe></div>-->
+    <body>
+        <img src="cdn/img/3.jpg">
     </body>
-
 </html>
-
